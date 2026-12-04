@@ -4,7 +4,7 @@ Free dataset of freelance hourly rates by profession and estimated total tax by 
 
 ## Contents
 
-- `freelance-rates-2026.csv` — BLS OEWS hourly wages (25th percentile, median, 75th percentile) and converted freelance hourly rates for 7 professions.
+- `freelance-rates-2026.csv` — 20 professions with BLS 25th/median/75th wages and derived freelance rates (proxy occupations flagged in the CSV).
 - `state-tax-75k.csv` — Estimated total tax (federal + state) for a single freelancer earning $75,000, by state.
 
 ## Methodology
