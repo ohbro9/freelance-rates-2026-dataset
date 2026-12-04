@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Freelance Rates 2026 Dataset"
+type: dataset
+authors:
+  - family-names: "Maney"
+    given-names: "Gurdeep"
+url: "https://usafreelancecalculator.com/freelance-hourly-rates-by-profession-2026.html"
+repository-code: "https://github.com/ohbro9/freelance-rates-2026-dataset"
+license: CC-BY-4.0
+abstract: "Freelance hourly rates by profession converted from BLS OEWS May 2025 wages (multiplier 2.8939), plus estimated total tax at $75,000 income by state. Published by USA Freelance Calculator."
+keywords:
+  - freelance
+  - dataset
+  - tax
+  - rates
