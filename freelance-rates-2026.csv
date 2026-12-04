@@ -1,0 +1,8 @@
+profession,bls_code,bls_hourly_wage_25th,bls_hourly_wage_median,bls_hourly_wage_75th,freelance_rate_25th,freelance_rate_median,freelance_rate_75th
+Graphic Designer,27-1024,23.55,30.27,39.46,68,88,114
+Software Developer,15-1252,50.58,65.38,82.68,146,189,239
+Web Developer,15-1254,30.88,44.54,60.69,89,129,176
+Writer,27-3043,27.99,36.98,49.07,81,107,142
+Video Editor,27-4032,25.35,36.26,50.63,73,105,147
+Virtual Assistant,43-6014,18.67,22.86,27.89,54,66,81
+Photographer,27-4021,17.33,21.47,30.16,50,62,87
